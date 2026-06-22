@@ -1,0 +1,47 @@
+/* Coherencia visual: Tipografía y variables de color */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333333;
+}
+
+/* Sección Hero Personalizada */
+.hero-section {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    min-height: 85vh;
+    padding: 80px 0;
+}
+
+.profile-img {
+    border: 5px solid rgba(255, 255, 255, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.profile-img:hover {
+    transform: scale(1.05);
+}
+
+/* Espaciados uniformes en las secciones */
+section {
+    scroll-margin-top: 56px; /* Evita que el navbar tape los títulos al clickear enlaces */
+}
+
+/* Animación sutil para las tarjetas */
+.card, .portfolio-item {
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s ease;
+}
+
+.card:hover, .portfolio-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+/* Personalización del botón de Bootstrap para la identidad visual */
+.btn-primary {
+    background-color: #2a5298;
+    border-color: #2a5298;
+}
+
+.btn-primary:hover {
+    background-color: #1e3c72;
+    border-color: #1e3c72;
+}
